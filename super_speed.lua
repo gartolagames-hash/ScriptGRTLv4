@@ -1,0 +1,1 @@
+-- super_speed.lua - script de exemplo
